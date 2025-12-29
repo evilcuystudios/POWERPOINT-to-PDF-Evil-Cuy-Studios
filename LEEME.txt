@@ -1,0 +1,53 @@
+======================================================================
+      CONVERTIDOR DE POWER POINT A PDF - EVIL CUY STUDIOS (v1.0)
+======================================================================
+Desarrollado por: PROCYON
+Sello de Calidad: 🐹 Evil Cuy Studios - "En el morder está el poder"
+
+       _     _          
+      (c).-.(c)      
+       / . . \       [ CUY PRESENTADOR ACTIVADO ]
+      =\__Y__/=      ----------------------------
+      /       \      ESTADO: LISTO PARA PROYECTAR
+      \_______/      OBJETIVO: PPTX -> PDF
+       `"" ""`       AUTOR: PROCYON
+
+======================================================================
+
+¡Misión aceptada! Tienes en tus manos el módulo de presentaciones de 
+élite. Convierte miles de diapositivas con la fuerza del Cuy.
+
+INSTRUCCIONES DE OPERACIÓN:
+---------------------------
+1. EJECUCIÓN:
+   Lanza "Convertidor de PPT a PDF - EVIL CUY STUDIOS.exe".
+
+2. SELECCIÓN DE OBJETIVOS:
+   Se abrirá un selector. Elige la carpeta donde están tus archivos
+   de PowerPoint (.pptx, .ppt o .pptm).
+
+3. PROCESAMIENTO:
+   El Cuy Presentador proyectará y convertirá cada diapositiva. 
+   Puedes ver el avance en tiempo real en la terminal.
+
+4. BÓVEDA DE RESULTADOS:
+   El sistema creará la carpeta "RESULTADOS_PPTX" dentro del origen.
+   Tus presentaciones originales están a salvo, el Cuy no las toca.
+
+5. EXTRACCIÓN:
+   La bóveda se abrirá automáticamente al finalizar la misión.
+
+REQUISITOS DEL SISTEMA:
+-----------------------
+- Sistema Operativo: Windows 10 o Windows 11.
+- Software Base: Microsoft PowerPoint instalado (Obligatorio).
+
+NOTAS DEL DESARROLLADOR:
+------------------------
+- Cierra tus presentaciones de PowerPoint antes de iniciar.
+- Si procesas miles de archivos, asegúrate de tener suficiente RAM.
+- El programa es 100% portátil.
+
+----------------------------------------------------------------------
+      "No hay presentación que se resista al Cuy."
+======================================================================
